@@ -7,6 +7,8 @@ import { Component, Input ,OnInit} from '@angular/core';
   styleUrl: './macchina.css'
 })
 export class Macchina {
+  componente = ["bulloni","viti","ferro"]
+
 
   @Input() name!: string;
   ngOnInit(){}
